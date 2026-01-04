@@ -1,0 +1,8 @@
+# Output files
+*.mp4
+*.h264
+*.aac
+
+# OS files
+.DS_Store
+Thumbs.db
